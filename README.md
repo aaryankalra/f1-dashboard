@@ -10,6 +10,10 @@ An interactive Formula 1 analytics dashboard built using OpenF1 API, Microsoft E
 
 <img src="screenshots/4_GrandPrix.png" width="500">
 
+## Working
+### Head to Head (v2 feature)
+![H2H .gif](./working/pnd_h2h.gif)
+
 ## Dashboard Design
 I created the design from scratch using Canva, focusing on an F1 inspired aesthetic to make the dashboard visually appealing. I've also attaches the template images in the ```/template``` folder to access
 
