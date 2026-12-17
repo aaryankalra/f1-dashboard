@@ -1,19 +1,12 @@
 # 🏎️ F1 Analytics Dashboard
 An interactive Formula 1 analytics dashboard built using OpenF1 API, Microsoft Excel and Power BI
 
-## Screenshots
-<img src="screenshots/1_Home.png" width="500">
-
-<img src="screenshots/2_WorldMap.png" width="500">
-
-<img src="screenshots/3_Constructor.png" width="500">
-
-<img src="screenshots/4_GrandPrix.png" width="500">
-
 ## Working
-### Season Overview (updated)
+### Season Overview
 ![Overview .gif](/working/p2_overview.gif)
-### Head to Head (v2 feature)
+### Grand Prix
+![Grand Prix .gif](/working/pnd_grand_prix.gif)
+### Head to Head
 ![H2H .gif](/working/pnd_h2h.gif)
 
 ## Dashboard Design
