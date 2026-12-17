@@ -11,6 +11,8 @@ An interactive Formula 1 analytics dashboard built using OpenF1 API, Microsoft E
 <img src="screenshots/4_GrandPrix.png" width="500">
 
 ## Working
+### Season Overview (updated)
+![Overview .gif](/working/p2_overview.gif)
 ### Head to Head (v2 feature)
 ![H2H .gif](/working/pnd_h2h.gif)
 
