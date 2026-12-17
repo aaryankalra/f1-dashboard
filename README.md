@@ -16,4 +16,5 @@ I created the design from scratch using Canva, focusing on an F1 inspired aesthe
 Dataset accessed from OpenF1 API. I took the dataset from their open-source API, and performed data cleaning, preparation and dashboard development independently as part of this project
 
 **🌐 Website:** https://openf1.org/
+<br>
 **💻 GitHub Repository:** https://github.com/br-g/openf1
